@@ -6,7 +6,7 @@ export default defineAstroPaperConfig({
     title: "cc-caffeine's blog",
     description: "cc-caffeine 的 blog, 专门写没用的文字",
     author: "cc-caffeine",
-    profile: "https://cc-caffine",
+    profile: "https://cc-caffine.com",
     ogImage: "default-og.jpg",
     lang: "zh-cn",
     timezone: "Asia/Singapore",
@@ -23,7 +23,7 @@ export default defineAstroPaperConfig({
     showArchives: true,
     showBackButton: true,
     editPost: {
-      enabled: true,
+      enabled: false,
       url: "https://github.com/satnaing/astro-paper/edit/main/",
     },
     search: "pagefind",
@@ -31,6 +31,7 @@ export default defineAstroPaperConfig({
   socials: [
     { name: "github",   url: "https://github.com/cc-caffeine" },
     { name: "gitlab",   url: "https://gitlab.com/cc-Caffeine" },
+    { name: "telegram", url: "https://t.me/casonzzz" },
     { name: "mail",     url: "mailto:summersay1@outlook.com" },
   ],
   // shareLinks: [
